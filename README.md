@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=Hy,+my+name+is+Gaïa+Ducournau+👋;Bonjour,+je+m'apelle+Gaïa+Ducournau+👋" alt="Typing SVG">
+    <img src="https://readme-typing-svg.herokuapp.com?lines=Hy,+my+name+is+Gaïa+Ducournau+👋;Bonjour,+je+m'apelle+Gaiailou+👋" alt="Typing SVG">
   </a>
 </p>
 
 
-I'm 20 years old and I'm currently studying Web development at [`Ynov`](https://www.ynov.com/) and doing a sandwich course at `SII Sud-Ouest`
+I'm 23 years old and I'm currently software engineer
 
 ## My skills
 ### Languages & framework
