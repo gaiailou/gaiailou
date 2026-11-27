@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=Hy,+my+name+is+Gaïa+Ducournau+👋;Bonjour,+je+m'apelle+Gaiailou+👋" alt="Typing SVG">
+    <img src="https://readme-typing-svg.herokuapp.com?lines=Hy,+my+name+is+Gaiailou+👋;Bonjour,+je+m'apelle+Gaiailou+👋" alt="Typing SVG">
   </a>
 </p>
 
